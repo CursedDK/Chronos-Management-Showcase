@@ -1,10 +1,10 @@
 # Chronos Management
 
-**In development** · [Visit the app](https://app.makidk.net/) · [View screenshots](https://dimitriskgm.dev/#myProject)
+**In development** · [Visit the app](https://app.makidk.net/)
 
 I'm building a booking platform for local businesses. Customers need to find a service and choose a time. The business needs to see how that booking fits into the rest of the day.
 
-![Chronos Management landing page with a daily schedule and booking confirmation](https://dimitriskgm.dev/api/uploads/project-images/20261206190950-602dfd08f2e148e8b0637ce4bd2ea6e3.jpg)
+![Chronos Management landing page with a daily schedule and booking confirmation](homepage.jpg)
 
 ## Two views of the same appointment
 
